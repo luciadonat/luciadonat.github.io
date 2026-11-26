@@ -7,9 +7,9 @@
   <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll@0.5.3/dist/js/splide-extension-auto-scroll.min.js"></script>
   <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="leone.css">
+  <link rel="stylesheet" href="../showcase.css">
 </head>
-<body>
+<body class="page-leone">
   <!-- Header -->
   <header class="header">
     <nav class="nav">
@@ -21,7 +21,7 @@
         <li><a href="#">Ideas</a></li>
         <li><a href="#">Careers</a></li>-->
       </ul>
-     <a href="../contact/contact.html" class="contact">Contact</a>
+      <a href="../contact/contact.html" class="contact">Contact</a>
     </nav>
   </header>
 
@@ -29,81 +29,61 @@
   <main class="main">
     <div class="breadcrumb">
       <a href="../index.html">&larr; Work</a>
-      <span>A Flavour That Never Ages - Leone </span>
+      <span>PASTIGLIE LEONE </span>
       <!-- Aquí hago que el link abra el panel -->
       <a href="#info-panel" class="info">Info +</a>
     </div>
 
-<section style="
-  width: 100%;
-  height: 100vh;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  background-color: white;
-">
-    <iframe
-      src="https://player.vimeo.com/video/1125469139?badge=0&autopause=0&player_id=0&app_id=58479"
-      style="
-        width: 100%;
-        height: 100%;
-        border: 0;
-        display: block;
-      "
-      frameborder="0"
-      allow="autoplay; fullscreen; picture-in-picture"
-      allowfullscreen
-      title="case_study">
-    </iframe>
-  </div>
-</section>
-<section style="width:100%; margin:0; padding:0;">
-  <img 
-    src="./links/giff-leone-.gif" 
-    alt="Giff Leone" 
-    style="width:100%; height:auto; display:block; background-color:lightyellow;">
-</section>
-
-<section style="display:flex; justify-content:center; align-items:center; margin:0; padding:0;">
-  <img 
-    src="./links/leone_campaign.png" 
-    alt="Leone Campaign"
-    style="max-width:100%; height:auto; display:block;">
-</section>
-
-  <!-- <section class="related">
-      <h2>Related Work</h2>
-      <div class="related-grid">
-        <img src="related1.jpg" alt="Related project 1">
-        <img src="related2.jpg" alt="Related project 2">
-        <img src="related3.jpg" alt="Related project 3">
+    <section class="leone-video-section" style="width:100%; height:calc(100svh - 110px); min-height:0; margin:0; padding:0; display:flex; flex:0 0 auto; align-items:center; justify-content:center; overflow:hidden; background:#fff; box-sizing:border-box;">
+      <div class="leone-video-frame" style="position:relative; width:min(72%, 1246px, calc((100svh - 110px) * 16 / 9)); aspect-ratio:16 / 9; flex:0 1 auto;">
+        <iframe
+          src="https://player.vimeo.com/video/1125469139?title=0&amp;byline=0&amp;portrait=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
+          style="position:absolute; inset:0; width:100%; height:100%; border:0; display:block;"
+          frameborder="0"
+          allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          title="case_study">
+        </iframe>
       </div>
+      <script src="https://player.vimeo.com/api/player.js"></script>
     </section>
-  </main>-->
-  <!-- Panel oculto con info del proyecto -->
-  <div id="info-panel" class="info-panel">
-    <div class="info-content">
-      <a href="#" class="close-btn">&times;</a>
-      <h2>A Flavour That Never Ages</h2>
-      <p> Pastiglie Leone is an Italian confectionery icon, renowned for its artisanal candies, authentic <i>Made in Italy</i> craftsmanship, and a heritage that endures through time.
-        <br><br> Despite its rich heritage, the brand struggles with an outdated image among younger audiences. This campaign celebrates Leone as a timeless icon by bridging its heritage with a contemporary narrative, highlighting Leone’s historical relevance across generations.</p>
-    </div>
-  </div>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="footer-links">
-      <a href="#">Privacy Policy</a>
-      <a href="#">Cookies</a>
+    <section style="width:100%; margin:0; padding:0;">
+      <img
+        src="./links/giff-leone-.gif"
+        alt="Giff Leone"
+        style="width:100%; height:auto; display:block; background-color:lightyellow;">
+    </section>
+
+    <section style="display:flex; justify-content:center; align-items:center; margin:0; padding:0;">
+      <img
+        src="./links/leone_campaign.png"
+        alt="Leone Campaign"
+        style="max-width:100%; height:auto; display:block;">
+    </section>
+
+    <div id="info-panel" class="info-panel">
+      <div class="info-content">
+        <a href="#" class="close-btn">&times;</a>
+        <h2>PASTIGLIE LEONE<br>A flavour that never ages</h2>
+        <p> Pastiglie Leone is an Italian confectionery icon, renowned for its artisanal candies, authentic <i>Made in Italy</i> craftsmanship, and a heritage that endures through time.
+          <br><br> Despite its rich heritage, the brand struggles with an outdated image among younger audiences. This campaign celebrates Leone as a timeless icon by bridging its heritage with a contemporary narrative, highlighting Leone’s historical relevance across generations.</p>
+      </div>
     </div>
-    <div class="footer-links">
-      <a href="#">Subscribe</a>
-      <a href="#">Connect</a>
-      <a href="#">Location</a>
-      <a href="#">Sitemap</a>
-    </div>
-  </footer>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Cookies</a>
+      </div>
+      <div class="footer-links">
+        <a href="#">Subscribe</a>
+        <a href="#">Connect</a>
+        <a href="#">Location</a>
+        <a href="#">Sitemap</a>
+      </div>
+    </footer>
+  </main>
 </body>
 </html>
