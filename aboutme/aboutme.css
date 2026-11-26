@@ -113,20 +113,14 @@ body {
   word-spacing: 2px;
   text-align: center;
 }
-
-.brand:hover {
-  font-weight: 300; 
-  letter-spacing: 4.6px;
-  word-spacing: 2px;
-  /* El peso gordo al pasar el ratón */
-}
 .nav {
   display: flex;
-  justify-content: space-between;
+  justify-content:space-around;
   align-items: center;
 }
 
 .nav-links {
+  font-family: 'Gotham', sans-serif;
   list-style: none;
   display: flex;
   gap: 1.5rem;
@@ -136,13 +130,17 @@ body {
 .nav-links a,
 .contact {
   text-decoration: none;
-  color: #111;
+  color:black;
   font-size: 0.95rem;
 }
+
+.contact {
+  display: flex;
+  margin-left: 2rem;
+}
 .nav-links a:hover,
-.contact:hover{
-  font-weight: 400; 
-  /* se vuelve más grueso */
+.contact:hover {
+  font-weight: 400; /* se vuelve más grueso */
 }
 
 .contact {
@@ -208,6 +206,32 @@ body {
     border-bottom: 1px solid black;
     padding-bottom: 2px;
 }
+/* Cursor personalizado */
+html,
+html body,
+html body * {
+  cursor: none !important;
+}
+
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 12px;
+  height: 12px;
+  background: #000;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 2147483647;
+  transform: translate(-50%, -50%);
+  display: block;
+  opacity: 1;
+}
+
+.cursor.active {
+  background: rgba(208, 240, 245, 0.5);
+}
+
 
 /* 6. RESPONSIVO */
 @media (max-width: 768px) {

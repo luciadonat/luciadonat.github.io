@@ -111,6 +111,24 @@ body * {
   font-family: 'Gotham', sans-serif;
 }
 
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 12px;
+  height: 12px;
+  background: black;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 2147483647;
+  transform: translate(-50%, -50%);
+  display: block;
+  opacity: 1;
+}
+.cursor.active {
+  background: rgba(208, 240, 245, 0.5);
+}
+
 body {
   font-weight: 300;
   font-style: normal;
